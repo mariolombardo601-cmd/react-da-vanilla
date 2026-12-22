@@ -1,0 +1,42 @@
+export const elencoCorsi = [
+  {
+    id: 1,
+    titolo: 'Fotografia con lo smartphone',
+    autore: 'Giulia Ferri',
+    tag: ['8 ore', 'Livello base'],
+    prezzo: 40,
+    novita: true,
+  },
+  {
+    id: 2,
+    titolo: 'Cucina vegetariana',
+    autore: 'Marco Bianchi',
+    tag: ['12 ore', 'Livello base'],
+    prezzo: 65,
+    novita: false,
+  },
+  {
+    id: 3,
+    titolo: 'Inglese per viaggiare',
+    autore: 'Sarah Collins',
+    tag: ['20 ore', 'Livello intermedio'],
+    prezzo: 0,
+    novita: false,
+  },
+  {
+    id: 4,
+    titolo: 'Il primo sito web',
+    autore: 'Luca Romano',
+    tag: ['10 ore', 'Livello base'],
+    prezzo: 50,
+    novita: true,
+  },
+  {
+    id: 5,
+    titolo: 'Scrittura creativa',
+    autore: 'Elena Conti',
+    tag: ['16 ore', 'Livello avanzato'],
+    prezzo: 0,
+    novita: false,
+  },
+]

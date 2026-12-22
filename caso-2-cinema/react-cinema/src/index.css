@@ -1,0 +1,143 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+}
+
+body {
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  background: linear-gradient(180deg, #1b1526 0%, #110e17 100%);
+  color: #f2eee6;
+  line-height: 1.4;
+}
+
+.intestazione {
+  padding: 32px 24px;
+  text-align: center;
+  border-bottom: 4px solid #c8102e;
+}
+
+.intestazione h2 {
+  margin-top: 8px;
+  color: #b8b2a7;
+  font-size: 1.05rem;
+  font-weight: 400;
+}
+
+.avviso-conflitti {
+  max-width: 1080px;
+  margin: 24px auto 0;
+  padding: 16px 20px;
+  border: 1px solid #c8102e;
+  border-radius: 8px;
+  background: rgb(200 16 46 / 0.16);
+  color: #ffd6d6;
+}
+
+.avviso-conflitti h2 {
+  font-size: 1rem;
+  margin-bottom: 8px;
+  color: #ff6b6b;
+}
+
+.avviso-conflitti ul {
+  padding-left: 20px;
+}
+
+.elenco-film {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+  max-width: 1080px;
+  margin: 32px auto;
+  padding: 0 24px;
+}
+
+@media (max-width: 900px) {
+  .elenco-film {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .elenco-film {
+    grid-template-columns: 1fr;
+  }
+}
+
+.card-film {
+  padding: 20px;
+  border-radius: 10px;
+  background: #241f2e;
+}
+
+.titolo-film {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.titolo-film h2 {
+  font-size: 1.2rem;
+  font-weight: 700;
+}
+
+.badge-vietato {
+  flex-shrink: 0;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #c8102e;
+  color: #fff;
+  font-size: 0.75rem;
+  font-weight: 700;
+}
+
+.regista {
+  margin-top: 4px;
+  color: #b8b2a7;
+  font-size: 0.9rem;
+}
+
+.info-sala {
+  margin-top: 4px;
+  color: #b8b2a7;
+  font-size: 0.9rem;
+}
+
+.info-dettaglio + .info-dettaglio::before {
+  content: ' · ';
+}
+
+.orari {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin: 14px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.orario {
+  padding: 4px 10px;
+  border: 1px solid #f2c14e;
+  border-radius: 4px;
+  color: #f2c14e;
+  font-weight: 700;
+}
+
+.avviso-posti {
+  margin-top: 12px;
+  color: #f2c14e;
+  font-weight: 700;
+}
+
+.avviso-posti.esaurito {
+  color: #ff6b6b;
+}
+
+.pie-pagina {
+  padding: 24px;
+  text-align: center;
+  color: #b8b2a7;
+}
